@@ -1,5 +1,5 @@
-const PRODUCT_ADDRESS = 'studgram.ru';
-const DEVELOP_ADDRESS = 'http://localhost:5222';
+/** Адрес API по умолчанию; переопределяется REACT_APP_API_URL на этапе сборки */
+export const API_DEFAULT = 'http://localhost:5222';
 
-export const API_PRODUCT = `https://api.${PRODUCT_ADDRESS}`;
-export const API_DEVELOP = `${DEVELOP_ADDRESS}`;
+/** Веб-приложение администратора учебного заведения (frontend-institution) */
+export const INSTITUTION_PANEL_ADDRESS = 'http://localhost:3030';

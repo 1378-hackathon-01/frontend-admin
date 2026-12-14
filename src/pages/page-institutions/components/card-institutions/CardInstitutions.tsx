@@ -3,6 +3,7 @@ import { IAdminInstitutionBrief } from 'common/models';
 import { Box, Button, Flex, Header, Loader, Message } from 'components';
 import { handleAuthOnly, handleErrorAsync } from 'common/handlers';
 import { ApiInstitutions } from 'common/api';
+import { INSTITUTION_PANEL_ADDRESS } from 'common/const';
 import { CardInstitution, ModalAddInstitution, ModalDeleteInstitution } from './components';
 
 interface IProps {
@@ -87,7 +88,7 @@ function CardInstitutions(props: IProps) {
               </p>
               <p>
                 Более глубокое управления учебными заведениями осуществляется в отдельном{' '}
-                <a href='https://cp.studgram.ru'>веб-приложении администратора учебного заведения.</a>
+                <a href={INSTITUTION_PANEL_ADDRESS}>веб-приложении администратора учебного заведения.</a>
               </p>
             </Message>
 

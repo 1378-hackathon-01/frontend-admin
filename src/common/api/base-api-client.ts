@@ -1,4 +1,4 @@
-import { API_DEVELOP, API_PRODUCT } from 'common/const';
+import { API_DEFAULT } from 'common/const';
 import { ApiClient } from 'common/api-lib';
 import { AuthService } from 'common/services';
 
@@ -30,7 +30,7 @@ export abstract class BaseApiClient {
 
   /** Адрес должен начинаться с «/» */
   private createApiAddress(endpoint: string): string {
-    const address = process.env.REACT_APP_API_URL || (process.env.NODE_ENV === 'development' ? API_DEVELOP : API_PRODUCT);
+    const address = process.env.REACT_APP_API_URL || API_DEFAULT;
     return `${address}${endpoint}`;
   }
 }
